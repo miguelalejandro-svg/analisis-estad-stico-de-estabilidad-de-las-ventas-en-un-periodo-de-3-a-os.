@@ -1,0 +1,1 @@
+Hola, este analisis estadístico sirve para reconocer las outliers y la toma de decisiones sobre el saldo de la caja a mantener en los meses donde la venta sean bajas. Tambien sirve para que busquen formas de encontrar financiamiento o estabilizar las ventas mediante contratos SaaS.
